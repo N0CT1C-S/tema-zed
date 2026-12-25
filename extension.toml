@@ -1,0 +1,7 @@
+id = "tema-zed"
+name = "Glass Dark"
+version = "0.1.0"
+schema_version = 1
+authors = ["Sabil"]
+description = "Tema gelap transparan buat Zed"
+repository = "https://github.com/N0CT1C-S/tema-zed"
